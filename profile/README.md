@@ -57,7 +57,7 @@ The Model Context Protocol (MCP) is an open protocol that enables seamless integ
 We welcome contributions of all kinds! Whether you want to fix bugs, improve documentation, or propose new features, please see our [contributing guide](CONTRIBUTING.md) to get started.
 We follow the [Contributor Covenant Code of Conduct](https://github.com/modelcontextprotocol/.github/blob/main/CODE_OF_CONDUCT.md) and expect all community members, maintainers, and contributors to uphold these standards.
 
-Have questions? Join the community on [GitHub Discussions](https://github.com/modelcontextprotocol/.github/discussions) or [Discord](https://discord.gg/modelcontextprotocol).
+Have questions? Start a discussion on [GitHub Discussions](https://github.com/modelcontextprotocol/.github/discussions) or [Discord](https://discord.gg/modelcontextprotocol).
 
 ## About
 
