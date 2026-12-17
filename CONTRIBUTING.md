@@ -10,6 +10,7 @@ This is the default guide for repositories in the [`modelcontextprotocol`](https
 
 - **Vulnerabilities:** report them in private. Follow the [security policy](https://modelcontextprotocol.io/community/policies#reporting-a-vulnerability), and never post one in a public issue, discussion or pull request.
 - **Bugs:** open an issue in the repository it affects. Check for duplicates first.
+- **Missing protocol features:** don't open an issue in an SDK repository. SDKs implement the specification and can't add protocol features on their own. [Propose a protocol change](https://modelcontextprotocol.io/community/contributing#propose-a-protocol-change) instead.
 - **Ideas and questions about the protocol:** start on the [MCP Contributor Discord](https://discord.gg/modelcontextprotocol). It is for people working on MCP and is not a support channel.
 
 ## Open a pull request
