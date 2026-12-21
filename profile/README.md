@@ -51,6 +51,12 @@ The Model Context Protocol (MCP) is an open protocol that enables seamless integ
 - [servers](https://github.com/modelcontextprotocol/servers) - List of maintained servers
 - [ext-apps](https://github.com/modelcontextprotocol/ext-apps) - SDK and specification for MCP Apps Extension
 - [ext-auth](https://github.com/modelcontextprotocol/ext-auth) - List of authorization extensions
+- [ext-tasks](https://github.com/modelcontextprotocol/ext-tasks) - Asynchronous execution and progress tracking for long-running operations
+- [ext-skills](https://github.com/modelcontextprotocol/ext-skills) - Discovery and retrieval of Agent Skills over MCP
+- [ext-server-card](https://github.com/modelcontextprotocol/ext-server-card) - Discovery of MCP server metadata over HTTP
+- [ext-events](https://github.com/modelcontextprotocol/ext-events) - Subscriptions to events from external systems
+
+See the [Extensions Overview](https://modelcontextprotocol.io/extensions/overview) for the current status of each extension.
 
 ## Contributing
 
